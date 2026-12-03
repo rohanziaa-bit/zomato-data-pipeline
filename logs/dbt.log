@@ -1,0 +1,153 @@
+[0m19:27:32.619234 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224BFFE8470>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224C0BD18B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224C0BD10D0>]}
+
+
+============================== 19:27:32.628622 | ebfa5957-9fa5-4ebb-94d5-bcad906e3a24 ==============================
+[0m19:27:32.628622 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:27:32.629621 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'log_path': 'logs'}
+[0m19:27:32.630662 [debug] [MainThread]: Tracking: tracking
+[0m19:28:25.542113 [debug] [MainThread]: Starter project path: C:\Users\User\Desktop\ZOMATO AI DATA ENGINNEERING PROJECT\.venv\Lib\site-packages\dbt\include\starter_project
+[0m19:28:25.589027 [info ] [MainThread]: Setting up your profile.
+[0m19:28:29.240554 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:28:29.242031 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:28:29.242031 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:33:14.647111 [info ] [MainThread]: Profile zomato_ai_data_engineering written to C:\Users\User\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m19:33:14.651822 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m19:33:14.653752 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m19:33:14.654736 [info ] [MainThread]: python version: 3.12.7
+[0m19:33:14.655734 [info ] [MainThread]: python path: C:\Users\User\Desktop\ZOMATO AI DATA ENGINNEERING PROJECT\.venv\Scripts\python.exe
+[0m19:33:14.655734 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m19:33:14.773178 [info ] [MainThread]: Using profiles dir at C:\Users\User\.dbt
+[0m19:33:14.774381 [info ] [MainThread]: Using profiles.yml file at C:\Users\User\.dbt\profiles.yml
+[0m19:33:14.775183 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\User\Desktop\ZOMATO AI DATA ENGINNEERING PROJECT\zomato_ai_data_engineering\dbt_project.yml
+[0m19:33:14.777425 [info ] [MainThread]: adapter type: snowflake
+[0m19:33:14.778181 [info ] [MainThread]: adapter version: 1.12.5
+[0m19:33:14.942926 [info ] [MainThread]: Configuration:
+[0m19:33:14.943913 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m19:33:14.944993 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m19:33:14.946021 [info ] [MainThread]: Required dependencies:
+[0m19:33:14.947001 [debug] [MainThread]: Executing "git --help"
+[0m19:33:15.001784 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:33:15.002835 [debug] [MainThread]: STDERR: "b''"
+[0m19:33:15.002835 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:33:15.004255 [info ] [MainThread]: Connection:
+[0m19:33:15.004833 [info ] [MainThread]:   account: MMDLEOK-NZ37130
+[0m19:33:15.005832 [info ] [MainThread]:   user: ROHANZIAA@GMAIL.COM
+[0m19:33:15.006857 [info ] [MainThread]:   database:  ZOMATO
+[0m19:33:15.007813 [info ] [MainThread]:   warehouse: ZOMATO_WH
+[0m19:33:15.008793 [info ] [MainThread]:   role: accountadmin
+[0m19:33:15.009795 [info ] [MainThread]:   schema: staging
+[0m19:33:15.011926 [info ] [MainThread]:   authenticator: None
+[0m19:33:15.012847 [info ] [MainThread]:   oauth_client_id: None
+[0m19:33:15.013834 [info ] [MainThread]:   query_tag: None
+[0m19:33:15.013834 [info ] [MainThread]:   client_session_keep_alive: False
+[0m19:33:15.015820 [info ] [MainThread]:   host: None
+[0m19:33:15.016794 [info ] [MainThread]:   port: None
+[0m19:33:15.017800 [info ] [MainThread]:   proxy_host: None
+[0m19:33:15.017800 [info ] [MainThread]:   proxy_port: None
+[0m19:33:15.018834 [info ] [MainThread]:   protocol: None
+[0m19:33:15.019794 [info ] [MainThread]:   connect_retries: 1
+[0m19:33:15.020829 [info ] [MainThread]:   connect_timeout: None
+[0m19:33:15.021794 [info ] [MainThread]:   retry_on_database_errors: False
+[0m19:33:15.022796 [info ] [MainThread]:   retry_all: False
+[0m19:33:15.023793 [info ] [MainThread]:   insecure_mode: False
+[0m19:33:15.024793 [info ] [MainThread]:   reuse_connections: True
+[0m19:33:15.025821 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m19:33:15.026793 [info ] [MainThread]:   workload_identity_provider: None
+[0m19:33:15.027817 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m19:33:15.028793 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m19:33:15.029831 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m19:33:15.500683 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m19:33:15.506809 [debug] [MainThread]: Using snowflake connection "debug"
+[0m19:33:15.507919 [debug] [MainThread]: On debug: select 1 as id
+[0m19:33:15.508810 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:33:17.845887 [debug] [MainThread]: SQL status: SUCCESS 1 in 2.337 seconds
+[0m19:33:17.850999 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m19:33:17.852066 [info ] [MainThread]: [32mAll checks passed![0m
+[0m19:33:17.853011 [info ] [MainThread]: Your new dbt project "zomato_ai_data_engineering" was created!
+Initialized new project in C:\Users\User\Desktop\ZOMATO AI DATA ENGINNEERING PROJECT\zomato_ai_data_engineering\zomato_ai_data_engineering
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:33:17.856044 [debug] [MainThread]: Command `dbt init` succeeded at 19:33:17.855011 after 345.46 seconds
+[0m19:33:17.856044 [debug] [MainThread]: Connection 'debug' was left open.
+[0m19:33:17.857043 [debug] [MainThread]: On debug: Close
+[0m19:33:17.993275 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224BE68FF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224C38E8980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224C36E1B50>]}
+[0m19:33:17.994276 [debug] [MainThread]: Flushing usage events
+[0m19:33:19.629649 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:28:27.995921 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226B1DD48F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226B1CB7080>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226B24ACC50>]}
+
+
+============================== 15:28:28.008167 | 44da8f63-8bc5-4e77-bb5c-d1c6b0021b72 ==============================
+[0m15:28:28.008167 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m15:28:28.010079 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run --select staging', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m15:28:28.011090 [debug] [MainThread]: Tracking: tracking
+[0m15:28:28.012054 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\User\Desktop\ZOMATO AI DATA ENGINNEERING PROJECT\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:28:28.014054 [debug] [MainThread]: Command `dbt run` failed at 15:28:28.014054 after 0.49 seconds
+[0m15:28:28.015645 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226AFE2F530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226B458C320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226B1CB7080>]}
+[0m15:28:28.015645 [debug] [MainThread]: Flushing usage events
+[0m15:28:29.529965 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:13:45.304504 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A941704A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A94176F860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A9423F31A0>]}
+
+
+============================== 19:13:45.314544 | fb553c34-4850-4b72-8578-e18eb130a5c0 ==============================
+[0m19:13:45.314544 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:13:45.315786 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'invocation_command': 'dbt run --select stg_order_item', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m19:13:45.315786 [debug] [MainThread]: Tracking: tracking
+[0m19:13:45.316545 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\User\Desktop\ZOMATO AI DATA ENGINNEERING PROJECT\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:13:45.317927 [debug] [MainThread]: Command `dbt run` failed at 19:13:45.317927 after 0.31 seconds
+[0m19:13:45.318957 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A9423F31A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A943D3BDA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A9420B7530>]}
+[0m19:13:45.319707 [debug] [MainThread]: Flushing usage events
+[0m19:13:47.256605 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:56:51.895825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AC4EAFCDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AC4EAFCE60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AC4EAFCC80>]}
+
+
+============================== 19:56:51.902943 | 0c3ad839-b9a4-46c5-b5a1-17ed13647e04 ==============================
+[0m19:56:51.902943 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:56:51.902943 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m19:56:51.903925 [debug] [MainThread]: Tracking: tracking
+[0m19:56:51.903925 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\User\Desktop\ZOMATO AI DATA ENGINNEERING PROJECT\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:56:51.904963 [debug] [MainThread]: Command `dbt run` failed at 19:56:51.904963 after 0.22 seconds
+[0m19:56:51.905924 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AC4E8A3950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AC4E97AED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AC4EA95940>]}
+[0m19:56:51.905924 [debug] [MainThread]: Flushing usage events
+[0m19:56:53.335194 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:38:05.597814 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000129ED0E48F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000129EA55CBF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000129EB866D80>]}
+
+
+============================== 14:38:05.621704 | b3e7cec1-848f-4cbf-9811-910e20d45d29 ==============================
+[0m14:38:05.621704 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m14:38:05.623671 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt build', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m14:38:05.624665 [debug] [MainThread]: Tracking: tracking
+[0m14:38:05.625666 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\User\Desktop\ZOMATO AI DATA ENGINNEERING PROJECT\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:38:05.627666 [debug] [MainThread]: Command `dbt build` failed at 14:38:05.626666 after 0.50 seconds
+[0m14:38:05.627666 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000129EDC38F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000129ECC8B710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000129EF8D5C40>]}
+[0m14:38:05.628666 [debug] [MainThread]: Flushing usage events
+[0m14:38:07.727920 [debug] [MainThread]: An error was encountered while trying to flush usage events
